@@ -16,8 +16,9 @@
 
 		<mapping resource="com/rays/user/UserDTO.hbm.xml" />
 				<mapping resource="com/rays/user/MarksheetDTO.hbm.xml" />
+				
 		
 		
-
+    
 	</session-factory>
 </hibernate-configuration>
