@@ -69,5 +69,47 @@ public class UserModel {
 		}
 		return dto;
 	}
+	
+	public List<UserDTO> search(UserDTO dto, int pageNo, int pageSize) {
+
+		List<UserDTO> list = null;
+
+		SessionFactory sf = new Configuration().configure().buildSessionFactory();
+
+		Session session = sf.openSession();
+
+		// select * from UserDTO where 1=1
+		Criteria criteria = session.createCriteria(UserDTO.class);
+
+		if (dto != null) {
+			// and firstName like 'xyz%'
+			if (dto.getFirstName() != null && dto.getFirstName().length() > 0) {
+				criteria.add(Restrictions.like("firstName", dto.getFirstName() + "%"));
+			}
+			if (dto.getLastName() != null && dto.getLastName().length() > 0) {
+				criteria.add(Restrictions.like("lastName", dto.getLastName() + "%"));
+			}
+			if (dto.getLoginId() != null && dto.getLoginId().length() > 0) {
+				criteria.add(Restrictions.eq("loginId", dto.getLoginId()));
+			}
+			if (dto.getPassword() != null && dto.getPassword().length() > 0) {
+
+				criteria.add(Restrictions.eq("password", dto.getPassword()));
+			}
+		}
+
+		// limit pageNo, pageSize
+		if (pageSize > 0) {
+			pageNo = (pageNo - 1) * pageSize;
+			criteria.setFirstResult(pageNo); // initial index
+			criteria.setMaxResults(pageSize);// number of record
+		}
+
+		list = criteria.list();
+
+		return list;
+
+	}
 
 }
+

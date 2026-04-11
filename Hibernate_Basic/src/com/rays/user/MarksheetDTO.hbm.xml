@@ -2,28 +2,28 @@
 <!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
 "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
 <!-- Generated Jul 8, 2024, 10:50:45 AM by Hibernate Tools 3.5.0.Final -->
-<hibernate-mapping> 
+<hibernate-mapping>
 
-<class name="com.rays.user.MarksheetDTO" table="st_marksheet">
+	<class name="com.rays.user.MarksheetDTO" table="st_marksheet">
 		<id name="id" type="int">
 			<column name="id" />
 			<generator class="increment" />
 		</id>
 
-<property name="name" type="java.lang.String">
-<column name="name"/>
-</property>
+		<property name="name" type="java.lang.String">
+			<column name="name" />
+		</property>
 
 
-<property name="phy" type="int">
-<column name="Phy"/>
-</property>
+		<property name="phy" type="int">
+			<column name="Phy" />
+		</property>
 
-<property name="chem" type="int">
-<column name="Chem"/>
-</property>
-<property name="maths" type="int">
-<column name="Maths"/>
-</property>
-</class>
+		<property name="chem" type="int">
+			<column name="Chem" />
+		</property>
+		<property name="maths" type="int">
+			<column name="Maths" />
+		</property>
+	</class>
 </hibernate-mapping>

@@ -15,10 +15,10 @@
 		<property name="format_sql">true</property>
 
 		<mapping resource="com/rays/user/UserDTO.hbm.xml" />
-				<mapping resource="com/rays/user/MarksheetDTO.hbm.xml" />
-				
-		
-		
-    
+		<mapping resource="com/rays/user/MarksheetDTO.hbm.xml" />
+		<mapping resource="com/rays/user/StudentDTO.hbm.xml" />
+
+
+
 	</session-factory>
 </hibernate-configuration>
