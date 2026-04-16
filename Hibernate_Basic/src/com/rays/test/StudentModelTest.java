@@ -1,5 +1,8 @@
 package com.rays.test;
 
+import java.util.Iterator;
+import java.util.List;
+
 import org.hibernate.Session;
 
 import com.rays.model.StudentModel;
@@ -12,10 +15,33 @@ public class StudentModelTest {
 		//addTest();
 		//updateTest();
 		//deleteTest();
-		findByPkTest();
+		//findByPkTest();
+		//findByRollTest();
+		searchTest();
 	}
 
 	
+
+	private static void searchTest() {
+		StudentDTO dto=new StudentDTO();
+		StudentModel model=new StudentModel();
+		
+		dto.setAddress("p");
+		List<StudentDTO> list=model.search(dto, 0, 0);
+		Iterator it=list.iterator();
+		while(it.hasNext()) {
+	dto=(StudentDTO) it.next();
+    System.out.println("ID: " + dto.getId());
+    System.out.println("Name: " + dto.getName());
+    System.out.println("Roll No: " + dto.getRollNo());
+    System.out.println("Address: " + dto.getAddress());
+    System.out.println("Phy: " + dto.getPhy());
+			
+		}
+		
+	}
+
+
 
 	private static void addTest() {
 		StudentDTO dto = new StudentDTO();
@@ -66,5 +92,20 @@ public class StudentModelTest {
           }
 	}
 	
+	
+	private static void findByRollTest(){
+		StudentModel model=new StudentModel();
+		StudentDTO dto=new StudentDTO();
+		dto=model.findByRoll(202);
+		if(dto!=null) {
+			 System.out.println("ID: " + dto.getId());
+             System.out.println("Name: " + dto.getName());
+             System.out.println("Roll No: " + dto.getRollNo());
+             System.out.println("Address: " + dto.getAddress());
+         } else {
+             System.out.println("Record not found");
+         }
+		
+	}
 
 }

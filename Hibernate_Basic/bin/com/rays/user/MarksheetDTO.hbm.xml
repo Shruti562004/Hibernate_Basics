@@ -4,6 +4,7 @@
 <!-- Generated Jul 8, 2024, 10:50:45 AM by Hibernate Tools 3.5.0.Final -->
 <hibernate-mapping>
 
+
 	<class name="com.rays.user.MarksheetDTO" table="st_marksheet">
 		<id name="id" type="int">
 			<column name="id" />
