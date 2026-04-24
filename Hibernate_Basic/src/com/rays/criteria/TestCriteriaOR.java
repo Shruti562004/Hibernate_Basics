@@ -29,7 +29,6 @@ public class TestCriteriaOR {
 		List list = criteria.list();
 
 		Iterator it = list.iterator();
-
 		while (it.hasNext()) {
 			UserDTO dto = (UserDTO) it.next();
 			System.out.print(dto.getId());

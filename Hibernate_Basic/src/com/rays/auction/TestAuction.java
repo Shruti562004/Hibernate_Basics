@@ -37,6 +37,12 @@ public class TestAuction {
 		item.setId(1);
 		item.setDescription("auction 1");
 		item.setBids(bids);
+		
+		AuctionItem item1 = new AuctionItem();
+		item1.setId(4);
+		item1.setDescription("auction 4");
+		item1.setBids(bids);
+		
 
 		SessionFactory sf = new Configuration().configure().buildSessionFactory();
 

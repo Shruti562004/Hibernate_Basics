@@ -27,9 +27,9 @@ public class TestCriteriaMinMax {
 
 		ProjectionList p = Projections.projectionList();
 
-		//p.add(Projections.max("id"));
+		p.add(Projections.max("id"));
 
-		p.add(Projections.min("id"));
+		//p.add(Projections.min("id"));
 
 		criteria.setProjection(p);
 

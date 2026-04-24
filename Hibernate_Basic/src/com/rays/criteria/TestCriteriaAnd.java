@@ -26,7 +26,7 @@ public class TestCriteriaAnd {
 
 		criteria.add(Restrictions.like("firstName", "s%"));
 
-		criteria.add(Restrictions.like("lastName", "r%"));
+		criteria.add(Restrictions.like("lastName", "y%"));
 
 		List list = criteria.list();
 

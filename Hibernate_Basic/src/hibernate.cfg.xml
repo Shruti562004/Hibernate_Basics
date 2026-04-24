@@ -28,6 +28,12 @@
 		
 <mapping resource="com/rays/auction/AuctionItem.hbm.xml"/>
 <mapping resource="com/rays/auction/Bid.hbm.xml"/>
+	
+	 <mapping resource="com/rays/one/one/Employee.hbm.xml" />
+	 <mapping resource="com/rays/one/one/Address.hbm.xml" /> 
+	 <!-- <mapping resource="com/rays/inheritance/Payment.hbm.xml" /> -->
+	 
+	 	 <mapping resource="com/rays/subclass/Payment.hbm.xml" /> 
 
 	</session-factory>
 </hibernate-configuration>
