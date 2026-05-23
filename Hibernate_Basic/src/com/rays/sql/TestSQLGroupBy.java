@@ -35,3 +35,6 @@ public class TestSQLGroupBy {
 		session.close();
 	}
 }
+
+
+

@@ -14,10 +14,12 @@ public class TestGetLoad {
 
 		Session session = sf.openSession();
 
-		UserDTO dto = (UserDTO) session.load(UserDTO.class, 4);
+		//UserDTO dto = (UserDTO) session.load(UserDTO.class, 1);
 
-		// UserDTO dto = (UserDTO) session.get(UserDTO.class, 4);
-
+	 UserDTO dto = (UserDTO) session.get(UserDTO.class, 2);
+	 System.out.println(dto.getFirstName());
+	 System.out.println(dto.getLastName());
+	 System.out.println(dto.getLoginId());
 		System.out.println(dto);
 	}
 }
